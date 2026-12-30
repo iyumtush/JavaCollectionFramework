@@ -1,4 +1,4 @@
-package List;
+package Stack;
 
 import java.util.Collections;
 import java.util.Iterator;
